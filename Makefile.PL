@@ -12,7 +12,7 @@ all_from 'lib/Mojo/UserAgent/Cached.pm';
 resources
   license    => 'http://dev.perl.org/licenses/',
   bugtracker => 'https://github.com/nicomen/mojo-useragent-cached/issues',
-  repository => 'http://github.com/nicomen/mojo-useragent-cached',
+  repository => 'https://github.com/nicomen/mojo-useragent-cached',
 ;
 
 configure_requires 'Module::Install' => 0;
