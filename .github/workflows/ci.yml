@@ -67,3 +67,10 @@ jobs:
         make test
 
 
+
+  # upload to CPAN from a v* tag, only once every test job above has passed
+  release:
+    needs: test
+    if: startsWith(github.ref, 'refs/tags/v')
+    uses: nicomen/perl-matrix/.github/workflows/cpan-release.yml@v1
+    secrets: inherit
